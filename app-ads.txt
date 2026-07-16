@@ -1,0 +1,6 @@
+# app-ads.txt for ZhuoSheng HR Mobile Applications
+# This file is used for verifying ad networks and fraud prevention
+# For more information about app-ads.txt, visit: https://support.google.com/admob/answer/9268853
+
+# This is a placeholder file. Ad network configurations will be added
+# when mobile applications are published and integrated with advertising platforms.
